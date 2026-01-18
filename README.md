@@ -19,4 +19,3 @@ servindo também como registro da evolução no aprendizado.
 
 ## Vídeos
 Os exercícios possuem vídeos explicativos relacionados ao curso.
-Os links serão adicionados conforme a publicação.
